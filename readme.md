@@ -1,4 +1,6 @@
 ```
+START
+
 PRINT "Hello, give me a number."
 
 READ X
